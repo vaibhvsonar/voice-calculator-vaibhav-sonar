@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voice Based Calculator By Vaibhav Sonar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="vaibhav-voice-app">
+    <div class="container">
+        <h1>🎤 Voice Based Calculator<div class="cl">Vaibhav Sonar.</div></h1>
+
+        <button onclick="startRecognition()">🎙️ Speak</button>
+
+        <img src="voice.gif" alt="voice" id="voice">
+
+        <!-- OPTIONAL SOUND WAVES -->
+        <div class="wave" id="wave">
+            <span></span><span></span><span></span><span></span>
+        </div>
+
+        <p id="spokenText">Your speech will appear here...</p>
+        <h2 id="result">Result:</h2>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
